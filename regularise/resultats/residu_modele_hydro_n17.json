@@ -1,0 +1,12 @@
+{
+ "config": "modele_hydro",
+ "nx": 17,
+ "tau": 0.005,
+ "T": 0.1,
+ "eps": 0.01,
+ "pas": 20,
+ "residu_relatif_max": 5.14872509645164e-13,
+ "residu_relatif_med": 4.672318693678821e-13,
+ "residu_absolu_max": 2.8120287475340735e-18,
+ "n_moy": 4.15
+}

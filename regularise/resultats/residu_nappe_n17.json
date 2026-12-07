@@ -1,0 +1,12 @@
+{
+ "config": "nappe",
+ "nx": 17,
+ "tau": 0.005,
+ "T": 0.1,
+ "eps": 0.01,
+ "pas": 20,
+ "residu_relatif_max": 4.354846056678694e-14,
+ "residu_relatif_med": 2.3078161259455674e-14,
+ "residu_absolu_max": 1.9358868531001338e-18,
+ "n_moy": 4.55
+}

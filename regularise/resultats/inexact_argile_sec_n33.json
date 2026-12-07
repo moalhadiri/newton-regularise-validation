@@ -1,0 +1,59 @@
+[
+ {
+  "config": "argile_sec",
+  "nx": 33,
+  "tau": 0.0125,
+  "T": 1.0,
+  "eps": 0.0,
+  "eta": null,
+  "echec": false,
+  "n_moy": 4.2,
+  "n_max": 6,
+  "gmres_moy": null,
+  "cpu": 3999.7478550909996,
+  "ecart_direct": 0.0
+ },
+ {
+  "config": "argile_sec",
+  "nx": 33,
+  "tau": 0.0125,
+  "T": 1.0,
+  "eps": 0.0,
+  "eta": 0.001,
+  "echec": false,
+  "n_moy": 4.4625,
+  "n_max": 6,
+  "gmres_moy": 1.8823529411764706,
+  "cpu": 716.4125319700001,
+  "ecart_direct": 3.126388037344441e-12
+ },
+ {
+  "config": "argile_sec",
+  "nx": 33,
+  "tau": 0.0125,
+  "T": 1.0,
+  "eps": 0.0,
+  "eta": 1e-06,
+  "echec": false,
+  "n_moy": 4.2,
+  "n_max": 6,
+  "gmres_moy": 2.982142857142857,
+  "cpu": 667.4786751390002,
+  "ecart_direct": 5.400124791776761e-13
+ },
+ {
+  "config": "argile_sec",
+  "nx": 33,
+  "tau": 0.0125,
+  "T": 1.0,
+  "eps": 0.0,
+  "eta": 0.1,
+  "echec": false,
+  "n_moy": 5.1125,
+  "n_max": 7,
+  "gmres_moy": 1.0,
+  "cpu": 808.5325082590001,
+  "ecart_direct": 2.31028707275982e-09,
+  "ecart_note": "\u00e9cart mesur\u00e9 \u00e0 la solution eta=1e-6 (2.31e-9), elle-m\u00eame \u00e0 5.4e-13 du solveur direct : l'\u00e9cart au solveur direct vaut donc 2.3e-9 \u00e0 deux chiffres pr\u00e8s"
+ }
+]
