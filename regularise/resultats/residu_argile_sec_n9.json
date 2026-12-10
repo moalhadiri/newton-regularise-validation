@@ -1,0 +1,12 @@
+{
+ "config": "argile_sec",
+ "nx": 9,
+ "tau": 0.05,
+ "T": 1.0,
+ "eps": 0.0,
+ "pas": 20,
+ "residu_relatif_max": 9.106631811627935e-15,
+ "residu_relatif_med": 4.105880216767934e-15,
+ "residu_absolu_max": 3.917865904456837e-18,
+ "n_moy": 4.7
+}

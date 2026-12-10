@@ -1,0 +1,58 @@
+[
+ {
+  "s": 1.0,
+  "tau": 0.001,
+  "eps_seuil": 0.002917427014001166,
+  "rapport": 0.09225714271547629,
+  "converge_au_dessus": true
+ },
+ {
+  "s": 1.0,
+  "tau": 0.0001,
+  "eps_seuil": 0.001798870915128791,
+  "rapport": 0.1798870915128791,
+  "converge_au_dessus": true
+ },
+ {
+  "s": 1.0,
+  "tau": 1e-05,
+  "eps_seuil": 0.0006531305526474717,
+  "rapport": 0.2065380155810527,
+  "converge_au_dessus": true
+ },
+ {
+  "s": 1.0,
+  "tau": 1e-06,
+  "eps_seuil": 0.00021627185237270245,
+  "rapport": 0.21627185237270244,
+  "converge_au_dessus": true
+ },
+ {
+  "s": 0.5,
+  "tau": 0.001,
+  "eps_seuil": 0.01798870915128791,
+  "rapport": 0.17988709151287907,
+  "converge_au_dessus": true
+ },
+ {
+  "s": 0.5,
+  "tau": 0.0001,
+  "eps_seuil": 0.009772372209558112,
+  "rapport": 0.21053937692175523,
+  "converge_au_dessus": true
+ },
+ {
+  "s": 0.5,
+  "tau": 1e-05,
+  "eps_seuil": 0.004677351412871981,
+  "rapport": 0.21710342088869536,
+  "converge_au_dessus": true
+ },
+ {
+  "s": 0.5,
+  "tau": 1e-06,
+  "eps_seuil": 0.002187761623949552,
+  "rapport": 0.21877616239495518,
+  "converge_au_dessus": true
+ }
+]

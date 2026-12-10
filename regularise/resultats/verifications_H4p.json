@@ -1,0 +1,80 @@
+{
+ "jacobien": [
+  {
+   "n": 4,
+   "beta": 0.0,
+   "lignes_libres": 27,
+   "positifs": 0,
+   "positifs_par_ligne": 0.0,
+   "valeur_fois_h_min": null,
+   "valeur_fois_h_max": null
+  },
+  {
+   "n": 8,
+   "beta": 0.0,
+   "lignes_libres": 343,
+   "positifs": 0,
+   "positifs_par_ligne": 0.0,
+   "valeur_fois_h_min": null,
+   "valeur_fois_h_max": null
+  },
+  {
+   "n": 16,
+   "beta": 0.0,
+   "lignes_libres": 3375,
+   "positifs": 0,
+   "positifs_par_ligne": 0.0,
+   "valeur_fois_h_min": null,
+   "valeur_fois_h_max": null
+  },
+  {
+   "n": 4,
+   "beta": 0.2,
+   "lignes_libres": 27,
+   "positifs": 108,
+   "positifs_par_ligne": 4.0,
+   "valeur_fois_h_min": 0.03333333333333335,
+   "valeur_fois_h_max": 0.03333333333333335
+  },
+  {
+   "n": 8,
+   "beta": 0.2,
+   "lignes_libres": 343,
+   "positifs": 1372,
+   "positifs_par_ligne": 4.0,
+   "valeur_fois_h_min": 0.03333333333333335,
+   "valeur_fois_h_max": 0.03333333333333335
+  },
+  {
+   "n": 16,
+   "beta": 0.2,
+   "lignes_libres": 3375,
+   "positifs": 13500,
+   "positifs_par_ligne": 4.0,
+   "valeur_fois_h_min": 0.03333333333333335,
+   "valeur_fois_h_max": 0.03333333333333335
+  }
+ ],
+ "consistance": [
+  {
+   "n": 4,
+   "max": 0.35227939280515574,
+   "L2h": 0.10972551506930045
+  },
+  {
+   "n": 8,
+   "max": 0.09178619439427038,
+   "L2h": 0.028045865549272027
+  },
+  {
+   "n": 16,
+   "max": 0.02319207481123442,
+   "L2h": 0.007060552488601187
+  },
+  {
+   "n": 32,
+   "max": 0.005823947906488769,
+   "L2h": 0.0017689651845012656
+  }
+ ]
+}
